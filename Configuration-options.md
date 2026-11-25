@@ -1,4 +1,10 @@
-Various bowl trail line and name lable options can be chosen form. Edit `skieogame\mods\ResortMapBowlTweaks\ResortMapBowlTweaks.ini` with your desired values and restart the game. The shipped defaults are 'lines = dashed' and 'trail_name_text = default'.
+Various bowl trail line and name label options can be chosen from.
+
+These can be set via the Settings > Interface menu, underneath 'Trail rating style', as shown below:
+
+<img width="651" height="598" alt="image" src="https://github.com/user-attachments/assets/2191df40-f75d-4732-941f-e9049e2c4858" />
+
+Alternatively, edit `skieogame\mods\ResortMapBowlTweaks\ResortMapBowlTweaks.ini` with your desired values and restart the game. The shipped defaults are 'lines = dashed' and 'trail_name_text = default'.
 
 | Option | Values | Default | Effect |
 | --- | --- | --- | --- |
